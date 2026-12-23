@@ -1,0 +1,51 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: fieldops
+      POSTGRES_USER: fieldops
+      POSTGRES_PASSWORD: fieldops
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fieldops -d fieldops"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+
+  etl:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg2://fieldops:fieldops@postgres:5432/fieldops
+      LOOKBACK_DAYS: "7"
+      CHUNK_DAYS: "3"
+      REPORT_PATH: /app/results/run_report.json
+    command: ["python", "-m", "src.run"]
+    volumes:
+      - reports:/app/results
+
+  scheduler:
+    build: .
+    profiles: ["schedule"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg2://fieldops:fieldops@postgres:5432/fieldops
+      SCHEDULE_SECONDS: "3600"
+      LOOKBACK_DAYS: "7"
+      CHUNK_DAYS: "3"
+      REPORT_PATH: /app/results/run_report.json
+    command: ["python", "-m", "src.scheduler"]
+    restart: unless-stopped
+    volumes:
+      - reports:/app/results
+
+volumes:
+  pgdata:
+  reports:

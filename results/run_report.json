@@ -1,0 +1,41 @@
+{
+  "started_at": "2026-12-23T11:57:03.221025+00:00",
+  "finished_at": "2026-12-23T11:57:07.784953+00:00",
+  "duration_s": 4.564,
+  "source": "api",
+  "provider": "Open-Meteo",
+  "start_date": "2026-12-16",
+  "end_date": "2026-12-23",
+  "sites": ["tunis", "sfax", "sousse", "gabes"],
+  "windows": [
+    {"start": "2026-12-16", "end": "2026-12-18"},
+    {"start": "2026-12-19", "end": "2026-12-21"},
+    {"start": "2026-12-22", "end": "2026-12-23"}
+  ],
+  "rows_extracted": 768,
+  "rows_rejected": 0,
+  "rows_inserted": 768,
+  "rows_updated": 0,
+  "stg_hourly_rows": 768,
+  "mart_daily_rows": 32,
+  "quality_checks": [
+    {"name": "raw_no_null_keys", "passed": true, "actual": 0, "expected": 0},
+    {"name": "raw_unique_key", "passed": true, "actual": 0, "expected": 0},
+    {"name": "stg_invalid_ranges", "passed": true, "actual": 0, "expected": 0},
+    {"name": "stg_freshness", "passed": true, "actual": "2026-12-23 23:00:00", "expected": "within 48h"},
+    {"name": "mart_no_null_metrics", "passed": true, "actual": 0, "expected": 0},
+    {"name": "mart_aggregation_matches_stg", "passed": true, "actual": 0, "expected": 0}
+  ],
+  "quality_passed": true,
+  "second_run": {
+    "started_at": "2026-12-23T11:57:40.237162+00:00",
+    "duration_s": 2.49,
+    "rows_extracted": 768,
+    "rows_rejected": 0,
+    "rows_inserted": 0,
+    "rows_updated": 768,
+    "stg_hourly_rows": 768,
+    "mart_daily_rows": 32,
+    "quality_passed": true
+  }
+}
