@@ -1,41 +1,196 @@
 {
-  "started_at": "2026-12-23T11:57:03.221025+00:00",
-  "finished_at": "2026-12-23T11:57:07.784953+00:00",
-  "duration_s": 4.564,
+  "started_at": "2026-12-23T13:19:41.066307+00:00",
+  "finished_at": "2026-12-23T13:20:26.901786+00:00",
+  "duration_s": 45.836,
   "source": "api",
-  "provider": "Open-Meteo",
-  "start_date": "2026-12-16",
+  "start_date": "2026-09-22",
   "end_date": "2026-12-23",
-  "sites": ["tunis", "sfax", "sousse", "gabes"],
-  "windows": [
-    {"start": "2026-12-16", "end": "2026-12-18"},
-    {"start": "2026-12-19", "end": "2026-12-21"},
-    {"start": "2026-12-22", "end": "2026-12-23"}
+  "sites": [
+    "tunis",
+    "sfax",
+    "sousse",
+    "gabes"
   ],
-  "rows_extracted": 768,
+  "windows": [
+    {
+      "start": "2026-09-22",
+      "end": "2026-09-24"
+    },
+    {
+      "start": "2026-09-25",
+      "end": "2026-09-27"
+    },
+    {
+      "start": "2026-09-28",
+      "end": "2026-09-30"
+    },
+    {
+      "start": "2026-10-01",
+      "end": "2026-10-03"
+    },
+    {
+      "start": "2026-10-04",
+      "end": "2026-10-06"
+    },
+    {
+      "start": "2026-10-07",
+      "end": "2026-10-09"
+    },
+    {
+      "start": "2026-10-10",
+      "end": "2026-10-12"
+    },
+    {
+      "start": "2026-10-13",
+      "end": "2026-10-15"
+    },
+    {
+      "start": "2026-10-16",
+      "end": "2026-10-18"
+    },
+    {
+      "start": "2026-10-19",
+      "end": "2026-10-21"
+    },
+    {
+      "start": "2026-10-22",
+      "end": "2026-10-24"
+    },
+    {
+      "start": "2026-10-25",
+      "end": "2026-10-27"
+    },
+    {
+      "start": "2026-10-28",
+      "end": "2026-10-30"
+    },
+    {
+      "start": "2026-10-31",
+      "end": "2026-11-02"
+    },
+    {
+      "start": "2026-11-03",
+      "end": "2026-11-05"
+    },
+    {
+      "start": "2026-11-06",
+      "end": "2026-11-08"
+    },
+    {
+      "start": "2026-11-09",
+      "end": "2026-11-11"
+    },
+    {
+      "start": "2026-11-12",
+      "end": "2026-11-14"
+    },
+    {
+      "start": "2026-11-15",
+      "end": "2026-11-17"
+    },
+    {
+      "start": "2026-11-18",
+      "end": "2026-11-20"
+    },
+    {
+      "start": "2026-11-21",
+      "end": "2026-11-23"
+    },
+    {
+      "start": "2026-11-24",
+      "end": "2026-11-26"
+    },
+    {
+      "start": "2026-11-27",
+      "end": "2026-11-29"
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-02"
+    },
+    {
+      "start": "2026-12-03",
+      "end": "2026-12-05"
+    },
+    {
+      "start": "2026-12-06",
+      "end": "2026-12-08"
+    },
+    {
+      "start": "2026-12-09",
+      "end": "2026-12-11"
+    },
+    {
+      "start": "2026-12-12",
+      "end": "2026-12-14"
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-17"
+    },
+    {
+      "start": "2026-12-18",
+      "end": "2026-12-20"
+    },
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-23"
+    }
+  ],
+  "rows_extracted": 8928,
   "rows_rejected": 0,
-  "rows_inserted": 768,
+  "rows_inserted": 8928,
   "rows_updated": 0,
-  "stg_hourly_rows": 768,
-  "mart_daily_rows": 32,
+  "stg_hourly_rows": 8928,
+  "mart_daily_rows": 372,
   "quality_checks": [
-    {"name": "raw_no_null_keys", "passed": true, "actual": 0, "expected": 0},
-    {"name": "raw_unique_key", "passed": true, "actual": 0, "expected": 0},
-    {"name": "stg_invalid_ranges", "passed": true, "actual": 0, "expected": 0},
-    {"name": "stg_freshness", "passed": true, "actual": "2026-12-23 23:00:00", "expected": "within 48h"},
-    {"name": "mart_no_null_metrics", "passed": true, "actual": 0, "expected": 0},
-    {"name": "mart_aggregation_matches_stg", "passed": true, "actual": 0, "expected": 0}
+    {
+      "name": "raw_no_null_keys",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "raw_unique_key",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stg_invalid_ranges",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "stg_freshness",
+      "passed": true,
+      "actual": "2026-12-23 23:00:00",
+      "expected": "within 48h"
+    },
+    {
+      "name": "mart_no_null_metrics",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "mart_aggregation_matches_stg",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    }
   ],
   "quality_passed": true,
   "second_run": {
-    "started_at": "2026-12-23T11:57:40.237162+00:00",
-    "duration_s": 2.49,
-    "rows_extracted": 768,
+    "started_at": "2026-12-23T13:21:16.891985+00:00",
+    "duration_s": 68.907,
+    "rows_extracted": 8928,
     "rows_rejected": 0,
     "rows_inserted": 0,
-    "rows_updated": 768,
-    "stg_hourly_rows": 768,
-    "mart_daily_rows": 32,
+    "rows_updated": 8928,
+    "stg_hourly_rows": 8928,
+    "mart_daily_rows": 372,
     "quality_passed": true
   }
 }

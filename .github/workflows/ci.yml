@@ -37,3 +37,5 @@ jobs:
         run: pytest -q
       - name: End-to-end synthetic batch run
         run: python -m src.run --source synthetic --output results/ci_run_report.json
+      - name: Build GitHub Pages report
+        run: python scripts/build_report.py

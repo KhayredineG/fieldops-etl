@@ -5,3 +5,4 @@ __pycache__/
 .env
 results/*
 !results/run_report.json
+!results/mart_preview.csv
