@@ -1,6 +1,5 @@
 # FieldOps ETL — Automated Site Telemetry Pipeline
 
-[![CI](https://github.com/KhayredineG/fieldops-etl/actions/workflows/ci.yml/badge.svg)](https://github.com/KhayredineG/fieldops-etl/actions/workflows/ci.yml)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB)](requirements.txt)
 [![PostgreSQL 16](https://img.shields.io/badge/postgresql-16-336791)](docker-compose.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -99,7 +98,15 @@ pytest -q                                     # unit tests
 TEST_DATABASE_URL=postgresql+psycopg2://... pytest -q   # + PostgreSQL idempotency test
 ```
 
-GitHub Actions spins up a `postgres:16-alpine` service, runs `pytest -q` (including the idempotency integration test), and executes an end-to-end synthetic batch against that database on every push.
+The ready-to-use GitHub Actions workflow is committed at [`ci/workflow.yml`](ci/workflow.yml). It spins up a `postgres:16-alpine` service, runs `pytest -q` (including the idempotency integration test), and executes an end-to-end synthetic batch on every push.
+
+To activate it on GitHub, authorize the `workflow` OAuth scope once and move the file into place:
+
+```bash
+gh auth refresh --hostname github.com -s workflow
+mkdir -p .github/workflows && cp ci/workflow.yml .github/workflows/ci.yml
+git add .github/workflows/ci.yml && git commit -m "Enable GitHub Actions CI" && git push
+```
 
 ## Stack
 
